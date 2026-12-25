@@ -78,7 +78,7 @@ function Skills() {
 
               <div className="skill-header">
                 <span>{skill.name}</span>
-                <span>{skill.level}%</span>
+                
               </div>
 
               <div className="progress">

@@ -1,5 +1,7 @@
+
 import { useEffect, useState } from "react";
 import { Menu, X, Download } from "lucide-react";
+import { Link } from "react-router-dom";
 import "../styles/navbar.css";
 
 function Navbar() {
@@ -25,54 +27,37 @@ function Navbar() {
   return (
     <header className={scrolled ? "navbar navbar-scroll" : "navbar"}>
 
-      <a
-        href="#home"
-        className="logo"
-        onClick={closeMenu}
-      >
+      <Link to="/" className="logo" onClick={closeMenu}>
         Ilyass<span>.</span>
-      </a>
+      </Link>
 
       <nav className={open ? "nav active" : "nav"}>
 
-        <a href="#home" onClick={closeMenu}>
-          Accueil
-        </a>
+        <Link to="/" onClick={closeMenu}>Accueil</Link>
 
-        <a href="#about" onClick={closeMenu}>
-          À propos
-        </a>
+        <Link to="/about" onClick={closeMenu}>À propos</Link>
 
-        <a href="#services" onClick={closeMenu}>
-          Services
-        </a>
+        <Link to="/services" onClick={closeMenu}>Services</Link>
 
-        <a href="#skills" onClick={closeMenu}>
-          Compétences
-        </a>
+        <Link to="/skills" onClick={closeMenu}>Compétences</Link>
 
-        <a href="#projects" onClick={closeMenu}>
-          Projets
-        </a>
+        <Link to="/projects" onClick={closeMenu}>Projets</Link>
 
-        <a href="#experience" onClick={closeMenu}>
-          Parcours
-        </a>
+        <Link to="/experience" onClick={closeMenu}>Parcours</Link>
 
-        <a href="#contact" onClick={closeMenu}>
-          Contact
-        </a>
+        <Link to="/contact" onClick={closeMenu}>Contact</Link>
 
       </nav>
 
-   <a
-  href="/CV_Ilyass_Targhount.pdf"
-  download="CV_Ilyass_Targhount.pdf"
-  className="cv-btn"
->
-  <Download size={18} />
-  Télécharger mon CV
-</a>
+      <a
+        href="/CV_Ilyass_Targhount.pdf"
+        download="CV_Ilyass_Targhount.pdf"
+        className="cv-btn"
+      >
+        <Download size={18} />
+        Télécharger mon CV
+      </a>
+
       <button
         className="menu-btn"
         onClick={() => setOpen(!open)}

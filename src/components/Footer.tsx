@@ -1,5 +1,6 @@
 import * as Icons from "lucide-react";
 import "../styles/footer.css";
+import { Link } from "react-router-dom";
 
 function Footer() {
   return (
@@ -28,13 +29,13 @@ function Footer() {
 
           {/* EMAIL */}
 
-          <a
-  href="#contact"
+          <Link
+  to="/contact"
   aria-label="Contact"
 >
   <Icons.Mail size={20} />
   <span>Email</span>
-</a>
+</Link>
 
           {/* LINKEDIN */}
 
